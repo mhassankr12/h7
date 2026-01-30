@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iSkills Snake Game</title>
+    <meta name="description" content="Play the premium iSkills Snake game with levels and challenges.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="app-background"></div>
+
+    <div class="game-container">
+        <header class="game-header">
+            <h1 class="logo">iSkills</h1>
+            <div class="stats-bar">
+                <div class="stat-item">
+                    <span class="label">Score</span>
+                    <span class="value" id="score">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="label">Level</span>
+                    <span class="value" id="level">1</span>
+                </div>
+            </div>
+        </header>
+
+        <main class="canvas-wrapper">
+            <canvas id="gameCanvas" width="600" height="600"></canvas>
+
+            <div id="startScreen" class="overlay">
+                <h2 class="overlay-title">iSkills Snake</h2>
+                <p class="overlay-subtitle">Navigate the Trump Snake. Collect the votes.</p>
+                <div class="instructions">
+                    <div class="key-group">
+                        <span class="key">↑</span>
+                        <div class="row">
+                            <span class="key">←</span>
+                            <span class="key">↓</span>
+                            <span class="key">→</span>
+                        </div>
+                    </div>
+                    <p>Use arrow keys to move</p>
+                </div>
+                <button id="startBtn" class="primary-btn">Start Game</button>
+            </div>
+
+            <div id="gameOverScreen" class="overlay hidden">
+                <h2 class="overlay-title text-danger">Game Over</h2>
+                <p class="final-score-text">You reached Level <span id="finalLevel">1</span></p>
+                <div class="final-score-box">
+                    <span>Score</span>
+                    <span id="finalScore" class="big-score">0</span>
+                </div>
+                <button id="restartBtn" class="primary-btn">Try Again</button>
+            </div>
+        </main>
+
+        <footer class="game-footer">
+            <p>© 2026 iSkills Gaming</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
